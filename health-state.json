@@ -1,8 +1,8 @@
 {
   "hosts": {
     "103.79.184.97": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 2,
+      "last_status": "失效"
     },
     "13413.kstore.vip": {
       "consecutive_failures": 0,
@@ -69,8 +69,8 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.vkeys.cn": {
       "consecutive_failures": 0,
@@ -102,7 +102,7 @@
     },
     "api.yunmge.com": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "app.c.nf.migu.cn": {
       "consecutive_failures": 0,
@@ -118,15 +118,15 @@
     },
     "cyapi.top": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "dl.stream.qqmusic.qq.com": {
       "consecutive_failures": 0,
       "last_status": "异常"
     },
     "gc.kxwa.top": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "gitee.com": {
       "consecutive_failures": 0,
@@ -161,7 +161,7 @@
       "last_status": "异常"
     },
     "mcp.nianxinxz.com": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "mirror.com": {
@@ -174,7 +174,7 @@
     },
     "music-api.gdstudio.xyz": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "music-dl.sayqz.com": {
       "consecutive_failures": 2,
@@ -201,7 +201,7 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "nmobi.kuwo.cn": {
@@ -291,8 +291,8 @@
     "juhe": "异常",
     "lx": "可用",
     "qdy": "可用",
-    "xinghai": "可用",
+    "xinghai": "异常",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-10 14:29"
+  "updated_at": "2026-12-13 14:40"
 }
